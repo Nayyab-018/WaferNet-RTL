@@ -4,7 +4,7 @@
 **Tech Stack:** Verilog-2001 RTL • Verilator (Cycle-Accurate C++ Verification) • Yosys Logic Synthesis • Python
 
 ## Overview
-**WaferNet-RTL** is a synthesizable, 2-stage pipelined digital hardware accelerator engineered to execute the depthwise-separable convolutional layers of [`Edge-WaferNet`](https://github.com) directly on edge silicon (FPGA/ASIC). While `Edge-WaferNet` achieves **0.039 ms/wafer** on CPU and [`Nano-CIM`](https://github.com) explores analog compute-in-memory non-idealities, **WaferNet-RTL** bridges the gap to deterministic digital hardware—delivering **1 window/cycle pipelined throughput** with bit-exact C++ verification.
+**WaferNet-RTL** is a synthesizable, 2-stage pipelined digital hardware accelerator engineered to execute the depthwise-separable convolutional layers of [`Edge-WaferNet`](https://github.com/Nayyab-018/Edge-WaferNet) directly on edge silicon (FPGA/ASIC). While `Edge-WaferNet` achieves **0.039 ms/wafer** on CPU and [`Nano-CIM`](https://github.com/Nayyab-018/Nano-CIM) explores analog compute-in-memory non-idealities, **WaferNet-RTL** bridges the gap to deterministic digital hardware—delivering **1 window/cycle pipelined throughput** with bit-exact C++ verification.
 
 ## Hardware Architecture
 - **Stage 1 (3×3 Depthwise Spatial Engine):** 9 parallel signed `INT8` multiply-accumulate (MAC) units feeding a hardware ReLU pipeline register (`dw_reg`).
